@@ -1,5 +1,8 @@
 # soxu-releases
 
+[![Self Check](https://github.com/TanCan1998/soxu-releases/actions/workflows/self-check.yml/badge.svg?branch=main)](https://github.com/TanCan1998/soxu-releases/actions/workflows/self-check.yml)
+[![Release build](https://github.com/TanCan1998/soxu-releases/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/TanCan1998/soxu-releases/actions/workflows/release.yml)
+
 Verified cross-platform release builds, Scoop bucket, Homebrew tap and Winget manifests for **Soxu**.
 
 ## Verification & Provenance
